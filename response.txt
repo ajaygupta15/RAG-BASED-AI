@@ -1,0 +1,7 @@
+You're interested in learning more about HTML. In our Sigma web development course, we actually cover HTML in our first video.
+
+If you'd like to learn more about HTML, I recommend checking out Video 1: "Installing VS Code & How Websites Work". At around 1145 seconds into the video, I explain what HTML is and how it's used as a standard for building websites. You'll also see an example of basic HTML code at this timestamp.
+
+Additionally, in Video 14, "Introduction to CSS", I touch on HTML briefly when explaining the relationship between HTML, CSS, and JavaScript. However, if you want a more in-depth explanation of HTML, Video 1 is the better resource.
+
+So, feel free to head over to Video 1, and let me know if you have any further questions!
